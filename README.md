@@ -2,6 +2,8 @@
 
 COMS W4995 Deep Learning for Computer Vision, final project (Columbia University, Fall 2026). Author: Gianluca Garzaro.
 
+Presentation video (3 min, with demo): https://youtu.be/mxoa0SXDU1U
+
 The project replaces the dog in a photo or video clip with a **Bengal cat** and leaves the rest of the scene
 unchanged. It uses the video inpainting model **Wan2.1-VACE-1.3B** with a **rank-32 LoRA** trained on **180 single
 Bengal photos** from Oxford-IIIT Pet. No dog→cat pairs and no training videos are needed: every training sample is
