@@ -1,0 +1,162 @@
+{
+  "set": "main",
+  "split": "test",
+  "n_dogs": 30,
+  "seeds": [
+    0,
+    1
+  ],
+  "_note": "Final numbers: 30 TEST dogs x 2 seeds. Add the best tuned setting as an extra variant after the sweep.",
+  "variants": [
+    {
+      "name": "base"
+    },
+    {
+      "name": "base_ref",
+      "reference": true
+    },
+    {
+      "name": "lora_r8_180",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r8/epoch-2.safetensors",
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "lora_r32_180",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32/epoch-2.safetensors",
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "lora_r32_308",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32_plus/epoch-2.safetensors",
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "lora_r32_180_epoch0",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32/epoch-0.safetensors",
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "lora_r32_180_epoch1",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32/epoch-1.safetensors",
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "lora_r32_sel40",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32_sel40/epoch-2.safetensors",
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "lora_r32_sel80",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32_sel80/epoch-1.safetensors",
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "lora_r32_180_rosette",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32/epoch-2.safetensors",
+          1.0
+        ]
+      ],
+      "prompt": "a photo of a bengal cat with leopard-like rosettes on a golden coat"
+    },
+    {
+      "name": "lora_r32_180_cfg7",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32/epoch-2.safetensors",
+          1.0
+        ]
+      ],
+      "cfg": 7.0
+    },
+    {
+      "name": "lora_r32_180_steps40",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32/epoch-2.safetensors",
+          1.0
+        ]
+      ],
+      "steps": 40
+    },
+    {
+      "name": "lora_r32_180_combo",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32/epoch-2.safetensors",
+          1.0
+        ]
+      ],
+      "prompt": "a photo of a bengal cat with leopard-like rosettes on a golden coat",
+      "cfg": 7.0,
+      "steps": 40
+    },
+    {
+      "name": "lora_r32_180_6ep_epoch3",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32_6ep/epoch-3.safetensors",
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "lora_r32_180_6ep_epoch4",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32_6ep/epoch-4.safetensors",
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "lora_r32_180_6ep_epoch5",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32_6ep/epoch-5.safetensors",
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "lora_r32_180_rosette_steps40",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32/epoch-2.safetensors",
+          1.0
+        ]
+      ],
+      "prompt": "a photo of a bengal cat with leopard-like rosettes on a golden coat",
+      "steps": 40
+    }
+  ]
+}

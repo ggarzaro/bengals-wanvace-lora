@@ -1,0 +1,16 @@
+# Python 3.13, Apple Silicon (MPS). Versions are the ones the project ran with.
+# DiffSynth-Studio is installed separately from its own repo (see README).
+torch==2.15.0
+torchvision==0.29.2
+transformers==5.24.1
+peft==0.22.0
+accelerate==1.16.0
+safetensors==0.8.0
+numpy==2.5.5
+pillow==13.0.0
+imageio==2.38.2
+imageio-ffmpeg==0.8.2
+# DiffSynth's train.py imports librosa even for image-only training
+librosa==1.0.1
+# only for lora_delta_analysis.py (can also run with a system Python)
+matplotlib

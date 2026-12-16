@@ -1,0 +1,31 @@
+# Model weights (~18 GB), downloaded automatically on first run
+models/
+# Python environment
+venv/
+.venv/
+# Third-party repo, cloned as described in the README
+DiffSynth-Studio/
+# Generated images, videos, checkpoints and results
+# (the main LoRA checkpoint is tracked on purpose, see the README)
+outputs/
+
+# Datasets: only the small text files that list the data and its sources are tracked
+data/**
+!data/**/
+!data/**/metadata*.csv
+!data/**/heldout.txt
+!data/**/test_list.txt
+!data/**/sources.csv
+!data/**/sources.tsv
+data/**/metadata_smoke.csv
+data/oxford-iiit-pet/
+
+# Archives, backups, caches
+*.zip
+*.zip.*
+*.bak
+*.bak_*
+*.prev
+__pycache__/
+*.pyc
+.DS_Store

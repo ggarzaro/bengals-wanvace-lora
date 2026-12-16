@@ -1,0 +1,111 @@
+{
+  "set": "tune",
+  "split": "trainval",
+  "n_dogs": 8,
+  "seeds": [
+    0,
+    1
+  ],
+  "_note": "Tuning sweep on 8 TRAINVAL dogs (never the test dogs). Each variant changes one thing vs r32_180 or r32_308.",
+  "variants": [
+    {
+      "name": "r32_180",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32/epoch-2.safetensors",
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "r32_308",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32_plus/epoch-2.safetensors",
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "r32_180_cfg3.5",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32/epoch-2.safetensors",
+          1.0
+        ]
+      ],
+      "cfg": 3.5
+    },
+    {
+      "name": "r32_180_cfg7",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32/epoch-2.safetensors",
+          1.0
+        ]
+      ],
+      "cfg": 7.0
+    },
+    {
+      "name": "r32_180_alpha1.3",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32/epoch-2.safetensors",
+          1.3
+        ]
+      ]
+    },
+    {
+      "name": "r32_308_alpha1.3",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32_plus/epoch-2.safetensors",
+          1.3
+        ]
+      ]
+    },
+    {
+      "name": "blend_180x0.6+308x0.6",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32/epoch-2.safetensors",
+          0.6
+        ],
+        [
+          "outputs/loras/bengal_dit_r32_plus/epoch-2.safetensors",
+          0.6
+        ]
+      ]
+    },
+    {
+      "name": "r32_308_rosette_prompt",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32_plus/epoch-2.safetensors",
+          1.0
+        ]
+      ],
+      "prompt": "a photo of a bengal cat with leopard-like rosettes on a golden coat"
+    },
+    {
+      "name": "r32_308_negative",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32_plus/epoch-2.safetensors",
+          1.0
+        ]
+      ],
+      "negative": "tabby stripes, marbled coat, oversaturated, cartoon, illustration"
+    },
+    {
+      "name": "r32_180_steps40",
+      "loras": [
+        [
+          "outputs/loras/bengal_dit_r32/epoch-2.safetensors",
+          1.0
+        ]
+      ],
+      "steps": 40
+    }
+  ]
+}

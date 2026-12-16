@@ -1,0 +1,12 @@
+{
+  "set": "quick",
+  "split": "test",
+  "n_dogs": 3,
+  "seeds": [0],
+  "_note": "Short end-to-end check: 3 test dogs x 1 seed with the base model, base + reference photo and the main LoRA (about 10 min).",
+  "variants": [
+    {"name": "base"},
+    {"name": "base_ref", "reference": true},
+    {"name": "lora_r32_180", "loras": [["outputs/loras/bengal_dit_r32/epoch-2.safetensors", 1.0]]}
+  ]
+}
