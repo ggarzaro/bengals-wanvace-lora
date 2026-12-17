@@ -218,3 +218,5 @@ MPS has no float64 / complex128, which Wan uses for the timestep embedding and t
 - Web photos and video clips: the author and licence of each are listed in `data/*/sources.csv` and
   `data/videos/sources.tsv`. The dog clips are CC BY-SA 4.0 (Wikimedia Commons).
 - Full references are in the report.
+
+Claude helped me write this README.
